@@ -1,0 +1,6 @@
+{
+  "name": "CBench",
+  "description": "Sandboxed C and multi-language coding runner with real-time compilation, resource limits, syntax error highlighting, and an interactive web terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
